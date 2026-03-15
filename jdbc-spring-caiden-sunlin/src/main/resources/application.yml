@@ -1,0 +1,8 @@
+server:
+    port: 80
+spring:
+    datasource:
+        url: localhost:3392
+        driver-class-name: org.postgresql.Driver
+
+
